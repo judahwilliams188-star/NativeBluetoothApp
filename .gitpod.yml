@@ -1,0 +1,14 @@
+tasks:
+  - init: |
+      sdkmanager "platforms;android-34" "build-tools;34.0.0" "platform-tools"
+      yes | sdkmanager --licenses
+    name: Setup Android SDK
+
+ports:
+  - port: 8080
+    onOpen: ignore
+
+vscode:
+  extensions:
+    - vscjava.vscode-java-pack
+    - fwcd.kotlin
